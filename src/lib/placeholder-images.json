@@ -1,0 +1,34 @@
+{
+  "placeholderImages": [
+    {
+      "id": "leader-visual",
+      "description": "Poster oficial Líder Revelado",
+      "imageUrl": "https://picsum.photos/seed/leader-revelado/800/1200",
+      "imageHint": "political leader portrait poster"
+    },
+    {
+      "id": "book-3d",
+      "description": "3D render of a premium biography book",
+      "imageUrl": "https://picsum.photos/seed/bookbiography/600/800",
+      "imageHint": "3D book"
+    },
+    {
+      "id": "bonus-audiobook",
+      "description": "Professional studio headphones with audiobook interface",
+      "imageUrl": "https://picsum.photos/seed/audiobook/400/300",
+      "imageHint": "headphones audiobook"
+    },
+    {
+      "id": "bonus-mindmap",
+      "description": "Abstract organizational mind map graphic",
+      "imageUrl": "https://picsum.photos/seed/mindmap/400/300",
+      "imageHint": "mind map"
+    },
+    {
+      "id": "bonus-timeline",
+      "description": "Historical timeline infographic concept",
+      "imageUrl": "https://picsum.photos/seed/historytime/400/300",
+      "imageHint": "timeline infographic"
+    }
+  ]
+}
