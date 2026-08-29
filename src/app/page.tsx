@@ -12,12 +12,14 @@ import { BonusesSection } from "@/components/sections/bonuses";
 import { SocialProofSection } from "@/components/sections/social-proof";
 import PricingSection1 from "@/components/ui/pricing-section-1";
 import { Footer } from "@/components/sections/footer";
+import { BackRedirect } from "@/components/ui/back-redirect";
 
 export default function Home() {
   useReveal();
 
   return (
     <main className="flex flex-col min-h-screen">
+      <BackRedirect url="https://reveal-history-unlocked.lovable.app/" />
       <Hero />
       <BreakPattern />
       <ProblemSection />
